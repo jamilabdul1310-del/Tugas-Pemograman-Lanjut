@@ -1,0 +1,17 @@
+{
+  "name": "tokokampus-rendering-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample project Next.js App Router untuk praktikum & tugas Pekan 13: Analisis Strategi Rendering Modern (CSR, SSR, SSG, ISR, Streaming, Hydration, Caching)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
