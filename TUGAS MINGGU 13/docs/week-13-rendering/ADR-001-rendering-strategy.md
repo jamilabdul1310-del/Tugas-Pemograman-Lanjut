@@ -3,7 +3,7 @@
 - **Tanggal:** 2026-12-07
 - **Status:** Diusulkan
 - **Penyusun:** [Ihwan Muh Jamil & 60900124067]
-- **Proyek / Repositori:** TokoKampus — [Tautan Git Repositori]
+- **Proyek / Repositori:** TokoKampus — [https://github.com/jamilabdul1310-del/Tugas-Pemograman-Lanjut.git]
 
 ## 1. Context (Konteks & Permasalahan)
 

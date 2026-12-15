@@ -2,7 +2,7 @@
 
 - **Tanggal:** 2026-12-07
 - **Penyusun:** [Ihwan Muh Jamil & 60900124067]
-- **Proyek / Repositori:** TokoKampus Rendering Lab — [Tautan Repositori]
+- **Proyek / Repositori:** TokoKampus Rendering Lab — [https://github.com/jamilabdul1310-del/Tugas-Pemograman-Lanjut.git]
 
 ## 1. Tabel Perbandingan Strategi Rendering
 
